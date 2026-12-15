@@ -61,12 +61,12 @@ namespace Alchemy.Editor.Elements
         {
             get
             {
-                if (isNull) return field.Q<Label>().text;
+                if (isNull) return "string";//field.Q<Label>().text;
                 else return foldout.text;
             }
             set
             {
-                if (isNull) field.Q<Label>().text = value;
+                if (isNull) { } //field.Q<Label>().text = value;
                 else foldout.text = value;
             }
         }
